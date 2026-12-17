@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Apartment Hunt</title>
+<meta name="description" content="Daily Central Jersey 1-bedroom picks: in-unit laundry, pet-friendly, $1,800–$2,300.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700;800;900&family=Overpass+Mono:wght@500;600&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--ground:#eef2ee;--surface:#fff;--ink:#13201a;--muted:#5a6a62;--faint:#8a9a92;--line:#d6dfd8;--chip:#e4ece6;--sign:#0b5a41;--accent:#0b6b4c;--amber:#e2a02c;--amber-soft:#fbefd2;--amber-ink:#3a2803;--shadow:0 1px 2px rgba(19,32,26,.06),0 6px 18px rgba(19,32,26,.06);--display:"Overpass",system-ui,sans-serif;--body:"Public Sans",system-ui,sans-serif;--mono:"Overpass Mono",ui-monospace,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--ground:#0c1310;--surface:#141e19;--ink:#e4ede8;--muted:#9aaba2;--faint:#6f8279;--line:#25332c;--chip:#1c2923;--accent:#54c393;--amber:#f0b64d;--amber-soft:#3a2e14;--amber-ink:#f6dca6;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 22px rgba(0,0,0,.25);color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--ground);color:var(--ink);font:400 15px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:28px clamp(14px,3vw,28px) 48px}
+.sign{background:var(--sign);color:#fff;border-radius:14px;padding:clamp(20px,3vw,30px) clamp(20px,3.4vw,36px);box-shadow:inset 0 0 0 6px var(--sign),inset 0 0 0 9px rgba(255,255,255,.92),var(--shadow)}
+.kicker{font:700 12px/1.4 var(--display);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+h1{font:900 clamp(34px,5vw,54px)/1.02 var(--display);margin:8px 0 10px}
+.when{font:500 13px/1.5 var(--body);opacity:.85}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.stat{background:rgba(255,255,255,.12);border-radius:8px;padding:8px 12px;font:700 13px var(--display);letter-spacing:.04em}
+.stat b{font:900 20px var(--display);display:block}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 14px}
+.controls select,.controls input{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;color:inherit}
+.controls label{font:700 12px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;text-decoration:none}
+.card:hover{border-color:var(--accent)}
+.ph{aspect-ratio:4/3;background:var(--chip) center/cover no-repeat;position:relative}
+.tag{position:absolute;top:10px;left:10px;background:var(--amber);color:#3a2803;font:800 11px var(--display);letter-spacing:.1em;padding:4px 8px;border-radius:6px;text-transform:uppercase}
+.tag.drop{left:auto;right:10px;background:#0b6b4c;color:#fff}
+.bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.price{font:900 24px var(--display)}
+.nm{font-weight:700}
+.ad{color:var(--muted);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{background:var(--chip);border-radius:999px;padding:3px 9px;font:600 12px var(--mono);color:var(--muted)}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+footer{margin-top:28px;color:var(--faint);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="sign">
+    <div class="kicker">Central Jersey · 1 bedroom · updated daily</div>
+    <h1>Apartment Hunt</h1>
+    <div class="when">In-unit laundry · cats &amp; dogs OK · $1,800–$2,300 · ≤35 min to East Brunswick &amp; Edison<br>Last updated <b id="updated">…</b></div>
+    <div class="stats" id="stats"></div>
+  </header>
+  <div class="controls">
+    <label for="sort">Sort</label>
+    <select id="sort">
+      <option value="score">Best match</option>
+      <option value="price">Price: low → high</option>
+      <option value="commute">Shortest commute</option>
+      <option value="new">Newest first</option>
+      <option value="sqft">Biggest</option>
+    </select>
+    <label for="max">Max $</label>
+    <input id="max" type="number" step="50" min="1800" max="2300" value="2300" style="width:96px">
+    <label for="city">Town</label>
+    <select id="city"><option value="">All towns</option></select>
+  </div>
+  <div class="grid" id="grid"></div>
+  <footer>Listings from Zillow, refreshed every morning. Drive times are straight-line estimates — check the route before touring.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+let DATA={listings:[]};
+const fmt=n=>'$'+n.toLocaleString();
+function render(){
+  const sort=$('#sort').value, max=+$('#max').value||99999, city=$('#city').value;
+  let L=DATA.listings.filter(l=>l.price<=max&&(!city||l.city===city));
+  const by={score:(a,b)=>b.score-a.score,price:(a,b)=>a.price-b.price,commute:(a,b)=>a.commuteMax-b.commuteMax,new:(a,b)=>b.firstSeen.localeCompare(a.firstSeen),sqft:(a,b)=>(b.sqft||0)-(a.sqft||0)};
+  L.sort(by[sort]);
+  $('#grid').innerHTML=L.length?L.map(l=>`
+    <a class="card" href="${l.url}" target="_blank" rel="noopener">
+      <div class="ph" style="background-image:url('${l.img}')">${l.isNew?'<span class="tag">New today</span>':''}${l.priceDrop?`<span class="tag drop">↓ ${fmt(l.priceDrop)}</span>`:''}</div>
+      <div class="bd">
+        <div class="price">${fmt(l.price)}<span style="font:600 13px var(--body);color:var(--muted)">/mo</span></div>
+        <div class="nm">${esc(l.name)}</div>
+        <div class="ad">${esc(l.address)}</div>
+        <div class="chips">
+          ${l.sqft?`<span class="chip">${l.sqft} sqft</span>`:''}${l.baths?`<span class="chip">${l.baths} ba</span>`:''}
+          <span class="chip">EB ${l.commute['East Brunswick']}m</span><span class="chip">Edison ${l.commute['Edison']}m</span>
+          <span class="chip">since ${l.firstSeen.slice(5)}</span>
+        </div>
+      </div>
+    </a>`).join(''):'<div class="empty">No listings match those filters.</div>';
+}
+function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+fetch('listings.json?'+Date.now()).then(r=>r.json()).then(d=>{
+  DATA=d; $('#updated').textContent=d.updated;
+  const avg=d.listings.length?Math.round(d.listings.reduce((s,l)=>s+l.price,0)/d.listings.length):0;
+  $('#stats').innerHTML=`<div class="stat"><b>${d.count}</b>listings</div><div class="stat"><b>${d.newToday}</b>new today</div><div class="stat"><b>${d.goneToday}</b>gone today</div><div class="stat"><b>${fmt(avg)}</b>avg rent</div>`;
+  [...new Set(d.listings.map(l=>l.city).filter(Boolean))].sort().forEach(c=>$('#city').insertAdjacentHTML('beforeend',`<option>${esc(c)}</option>`));
+  render();
+});
+['#sort','#max','#city'].forEach(s=>$(s).addEventListener('input',render));
+</script>
+</body>
+</html>

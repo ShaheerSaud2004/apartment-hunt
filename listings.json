@@ -1,0 +1,1088 @@
+{
+ "updated": "2026-12-17 14:56",
+ "count": 36,
+ "newToday": 0,
+ "goneToday": 0,
+ "listings": [
+  {
+   "id": "/apartments/somerset-nj/douglass-gardens-apartments/ChWnJb/",
+   "url": "https://www.zillow.com/apartments/somerset-nj/douglass-gardens-apartments/ChWnJb/",
+   "name": "Douglass Gardens Apartments",
+   "address": "462A Hamilton St, Somerset, NJ",
+   "city": "Somerset",
+   "zip": "",
+   "lat": 40.49491,
+   "lng": -74.46059,
+   "price": 1829,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/46500a4e89fc49c26a578c7f448a31f9-p_e.jpg",
+   "commute": {
+    "East Brunswick": 19,
+    "Edison": 13
+   },
+   "commuteMax": 19,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1829
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 8.4
+  },
+  {
+   "id": "/apartments/north-brunswick-nj/georgetown-apartments/Cjgtqr/",
+   "url": "https://www.zillow.com/apartments/north-brunswick-nj/georgetown-apartments/Cjgtqr/",
+   "name": "Georgetown Apartments",
+   "address": "1470 Oaktree Dr, North Brunswick, NJ",
+   "city": "North Brunswick",
+   "zip": "",
+   "lat": 40.471478,
+   "lng": -74.4916,
+   "price": 1869,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/8e460db6eeac932b29b77e961a0146b0-p_e.jpg",
+   "commute": {
+    "East Brunswick": 18,
+    "Edison": 19
+   },
+   "commuteMax": 19,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1869
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 8.0
+  },
+  {
+   "id": "/apartments/south-river-nj/village-green/5YpjfG/",
+   "url": "https://www.zillow.com/apartments/south-river-nj/village-green/5YpjfG/",
+   "name": "Village Green",
+   "address": "156 Willett Ave, South River, NJ",
+   "city": "South River",
+   "zip": "",
+   "lat": 40.442318,
+   "lng": -74.37849,
+   "price": 1875,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/48dc7c79c2336ac9db434796fc971285-p_e.jpg",
+   "commute": {
+    "East Brunswick": 10,
+    "Edison": 20
+   },
+   "commuteMax": 20,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1875
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 7.8
+  },
+  {
+   "id": "/apartments/highland-park-nj/treetops-apartments/5Xt4NH/",
+   "url": "https://www.zillow.com/apartments/highland-park-nj/treetops-apartments/5Xt4NH/",
+   "name": "Treetops Apartments",
+   "address": "Treetops Apartments, 250 Treetops Dr #B571bae9a, Highland Park, NJ 08904",
+   "city": "Highland Park",
+   "zip": "08904",
+   "lat": 40.508694,
+   "lng": -74.4368,
+   "price": 1940,
+   "baths": 1,
+   "sqft": null,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/7eb06aafd0143975936cab206b16476a-p_e.jpg",
+   "commute": {
+    "East Brunswick": 20,
+    "Edison": 8
+   },
+   "commuteMax": 20,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1940
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 7.1
+  },
+  {
+   "id": "/apartments/north-brunswick-nj/colony-oaks/5YyGtC/",
+   "url": "https://www.zillow.com/apartments/north-brunswick-nj/colony-oaks/5YyGtC/",
+   "name": "Colony Oaks",
+   "address": "19 Petunia Dr, North Brunswick, NJ",
+   "city": "North Brunswick",
+   "zip": "",
+   "lat": 40.43602,
+   "lng": -74.522125,
+   "price": 1815,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/7fa60079bdebea5cd7ceee19d56f4b35-p_e.jpg",
+   "commute": {
+    "East Brunswick": 20,
+    "Edison": 28
+   },
+   "commuteMax": 28,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1815
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 6.8
+  },
+  {
+   "id": "/apartments/north-brunswick-nj/hidden-lake/5Yy8L8/",
+   "url": "https://www.zillow.com/apartments/north-brunswick-nj/hidden-lake/5Yy8L8/",
+   "name": "Hidden Lake",
+   "address": "1 Lincoln Pl, North Brunswick, NJ",
+   "city": "North Brunswick",
+   "zip": "",
+   "lat": 40.451805,
+   "lng": -74.51555,
+   "price": 1866,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/5711cabdaaa3244650847a1e5c3ddf22-p_e.jpg",
+   "commute": {
+    "East Brunswick": 20,
+    "Edison": 25
+   },
+   "commuteMax": 25,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1866
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 6.8
+  },
+  {
+   "id": "/apartments/somerset-nj/somerset-mews/5Xt4XR/",
+   "url": "https://www.zillow.com/apartments/somerset-nj/somerset-mews/5Xt4XR/",
+   "name": "Somerset Mews",
+   "address": "1 Reler Ln, Somerset, NJ",
+   "city": "Somerset",
+   "zip": "",
+   "lat": 40.444687,
+   "lng": -74.5272,
+   "price": 1850,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/4c70a3b88d233ff30081c01f27046766-p_e.jpg",
+   "commute": {
+    "East Brunswick": 21,
+    "Edison": 27
+   },
+   "commuteMax": 27,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1850
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 6.6
+  },
+  {
+   "id": "/apartments/somerset-nj/somerset-park/5Xt4Mm/",
+   "url": "https://www.zillow.com/apartments/somerset-nj/somerset-park/5Xt4Mm/",
+   "name": "Somerset Park",
+   "address": "201 Pickering Pl, Somerset, NJ",
+   "city": "Somerset",
+   "zip": "",
+   "lat": 40.44892,
+   "lng": -74.52675,
+   "price": 1900,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/2a6ccca10e6c7f93c3aee819c8fe4c6e-p_e.jpg",
+   "commute": {
+    "East Brunswick": 21,
+    "Edison": 26
+   },
+   "commuteMax": 26,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1900
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 6.3
+  },
+  {
+   "id": "/apartments/highland-park-nj/forest-glen/5Xxczs/",
+   "url": "https://www.zillow.com/apartments/highland-park-nj/forest-glen/5Xxczs/",
+   "name": "Forest Glen",
+   "address": "150 Forest Glen Dr, Highland Park, NJ",
+   "city": "Highland Park",
+   "zip": "",
+   "lat": 40.508003,
+   "lng": -74.4388,
+   "price": 2040,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/b6c911740b67e1c6b60d1b3ab61953f2-p_e.jpg",
+   "commute": {
+    "East Brunswick": 20,
+    "Edison": 9
+   },
+   "commuteMax": 20,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2040
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 6.1
+  },
+  {
+   "id": "/homedetails/1010-Cricket-Ln-UNIT-1010-Woodbridge-NJ-07095/2086711654_zpid/",
+   "url": "https://www.zillow.com/homedetails/1010-Cricket-Ln-UNIT-1010-Woodbridge-NJ-07095/2086711654_zpid/",
+   "name": "1010 Cricket Ln Unit 1010",
+   "address": "1010 Cricket Ln Unit 1010, Woodbridge, NJ 07095",
+   "city": "Woodbridge",
+   "zip": "07095",
+   "lat": 40.543613,
+   "lng": -74.28601,
+   "price": 1895,
+   "baths": 1,
+   "sqft": 950,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/befa476c784f23a1b73ba1b9a1f09a15-p_e.jpg",
+   "commute": {
+    "East Brunswick": 34,
+    "Edison": 24
+   },
+   "commuteMax": 34,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1895
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 6.0
+  },
+  {
+   "id": "/apartments/old-bridge-nj/stratford-apartments/ChWYNS/",
+   "url": "https://www.zillow.com/apartments/old-bridge-nj/stratford-apartments/ChWYNS/",
+   "name": "Stratford Apartments",
+   "address": "2-3 Stratford Apartments, Old Bridge, NJ",
+   "city": "Old Bridge",
+   "zip": "",
+   "lat": 40.41154,
+   "lng": -74.30036,
+   "price": 1850,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/dbe7baad24a17c649055213812030d55-p_e.jpg",
+   "commute": {
+    "East Brunswick": 22,
+    "Edison": 31
+   },
+   "commuteMax": 31,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1850
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.8
+  },
+  {
+   "id": "/homedetails/1-Tanglewood-Ct-Monmouth-Junction-NJ-08852/39172155_zpid/",
+   "url": "https://www.zillow.com/homedetails/1-Tanglewood-Ct-Monmouth-Junction-NJ-08852/39172155_zpid/",
+   "name": "1 Tanglewood Ct",
+   "address": "1 Tanglewood Ct, Monmouth Junction, NJ 08852",
+   "city": "Monmouth Junction",
+   "zip": "08852",
+   "lat": 40.42186,
+   "lng": -74.52409,
+   "price": 1900,
+   "baths": 1,
+   "sqft": 757,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/4e242a1fb284eb2c5371a6a6e74221dd-p_e.jpg",
+   "commute": {
+    "East Brunswick": 21,
+    "Edison": 30
+   },
+   "commuteMax": 30,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1900
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.8
+  },
+  {
+   "id": "/apartments/sayreville-nj/camelot-at-townelake/CnNydj/",
+   "url": "https://www.zillow.com/apartments/sayreville-nj/camelot-at-townelake/CnNydj/",
+   "name": "Camelot at Townelake",
+   "address": "5101 Brown Rd, Sayreville, NJ",
+   "city": "Sayreville",
+   "zip": "",
+   "lat": 40.4689,
+   "lng": -74.35903,
+   "price": 2140,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/32f1c11335467cfb84e4ca02432259f1-p_e.jpg",
+   "commute": {
+    "East Brunswick": 16,
+    "Edison": 17
+   },
+   "commuteMax": 17,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2140
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.7
+  },
+  {
+   "id": "/apartments/piscataway-nj/pleasant-view-gardens/Cjh6NP/",
+   "url": "https://www.zillow.com/apartments/piscataway-nj/pleasant-view-gardens/Cjh6NP/",
+   "name": "Pleasant View Gardens",
+   "address": "258 Carlton Ave, Piscataway, NJ",
+   "city": "Piscataway",
+   "zip": "",
+   "lat": 40.56834,
+   "lng": -74.44092,
+   "price": 1849,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/7683406b99e4845a5fe17254aeba6f61-p_e.jpg",
+   "commute": {
+    "East Brunswick": 32,
+    "Edison": 15
+   },
+   "commuteMax": 32,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1849
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.6
+  },
+  {
+   "id": "/apartments/monmouth-junction-nj/royal-oaks-and-east-garden/CjFD29/",
+   "url": "https://www.zillow.com/apartments/monmouth-junction-nj/royal-oaks-and-east-garden/CjFD29/",
+   "name": "Royal Oaks and East Garden",
+   "address": "701 Royal Oaks Ct, Monmouth Junction, NJ",
+   "city": "Monmouth Junction",
+   "zip": "",
+   "lat": 40.42048,
+   "lng": -74.523254,
+   "price": 1899,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/19f39d995aa3e6d5bc2c82c3d2abd548-p_e.jpg",
+   "commute": {
+    "East Brunswick": 20,
+    "Edison": 30
+   },
+   "commuteMax": 30,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1899
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.5
+  },
+  {
+   "id": "/apartments/north-brunswick-nj/presidential-estates/Ch6dtM/",
+   "url": "https://www.zillow.com/apartments/north-brunswick-nj/presidential-estates/Ch6dtM/",
+   "name": "Presidential Estates",
+   "address": "Presidential Estates, 500 Adams Ln APT 19F, North Brunswick, NJ 08902",
+   "city": "North Brunswick",
+   "zip": "08902",
+   "lat": 40.44204,
+   "lng": -74.477905,
+   "price": 2195,
+   "baths": 1,
+   "sqft": 947,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/11e4e08696a498624636b6f7224dc474-p_e.jpg",
+   "commute": {
+    "East Brunswick": 14,
+    "Edison": 22
+   },
+   "commuteMax": 22,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2195
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.4
+  },
+  {
+   "id": "/apartments/somerset-nj/countryside/BT4p9y/",
+   "url": "https://www.zillow.com/apartments/somerset-nj/countryside/BT4p9y/",
+   "name": "Countryside",
+   "address": "1901 State Highway 27, Somerset, NJ",
+   "city": "Somerset",
+   "zip": "",
+   "lat": 40.45965,
+   "lng": -74.50947,
+   "price": 2050,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/5ca5c5d2a4cc713c520fbeeb960c3966-p_e.jpg",
+   "commute": {
+    "East Brunswick": 20,
+    "Edison": 23
+   },
+   "commuteMax": 23,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2050
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.4
+  },
+  {
+   "id": "/apartments/fords-nj/the-crossings-at-one/CkBN6r/",
+   "url": "https://www.zillow.com/apartments/fords-nj/the-crossings-at-one/CkBN6r/",
+   "name": "The Crossings at One",
+   "address": "100 Tulip Dr, Fords, NJ",
+   "city": "Fords",
+   "zip": "",
+   "lat": 40.549046,
+   "lng": -74.315926,
+   "price": 1890,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/a0bf3c101eb359f513f5f0b49c624731-p_e.jpg",
+   "commute": {
+    "East Brunswick": 33,
+    "Edison": 20
+   },
+   "commuteMax": 33,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1890
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.0
+  },
+  {
+   "id": "/apartments/woodbridge-nj/crossroads-gardens-apartments/5Xt9Zt/",
+   "url": "https://www.zillow.com/apartments/woodbridge-nj/crossroads-gardens-apartments/5Xt9Zt/",
+   "name": "Crossroads Gardens Apartments",
+   "address": "1 Pikeview Ln, Woodbridge, NJ",
+   "city": "Woodbridge",
+   "zip": "",
+   "lat": 40.539528,
+   "lng": -74.29155,
+   "price": 1890,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/dba90ef1370c0f54a54e193c289198c1-p_e.jpg",
+   "commute": {
+    "East Brunswick": 33,
+    "Edison": 23
+   },
+   "commuteMax": 33,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1890
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 5.0
+  },
+  {
+   "id": "/apartments/piscataway-nj/piscataway-park/5XrS2y/",
+   "url": "https://www.zillow.com/apartments/piscataway-nj/piscataway-park/5XrS2y/",
+   "name": "Piscataway Park",
+   "address": "3060 New Brunswick Ave, Piscataway, NJ",
+   "city": "Piscataway",
+   "zip": "",
+   "lat": 40.571495,
+   "lng": -74.43854,
+   "price": 1909,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/79720a40415007b9fb4ff0eeb171bbef-p_e.jpg",
+   "commute": {
+    "East Brunswick": 33,
+    "Edison": 15
+   },
+   "commuteMax": 33,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     1909
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 4.8
+  },
+  {
+   "id": "/apartments/somerset-nj/the-park-at-franklin/5Xt3dg/",
+   "url": "https://www.zillow.com/apartments/somerset-nj/the-park-at-franklin/5Xt3dg/",
+   "name": "The Park at Franklin",
+   "address": "1 John F Kennedy Blvd, Somerset, NJ",
+   "city": "Somerset",
+   "zip": "",
+   "lat": 40.50886,
+   "lng": -74.48945,
+   "price": 2150,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/59aa6fe3a6e77e7e7a39d11db6429816-p_e.jpg",
+   "commute": {
+    "East Brunswick": 24,
+    "Edison": 16
+   },
+   "commuteMax": 24,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2150
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 4.2
+  },
+  {
+   "id": "/apartments/edison-nj/oxford-arms/5Xt4MX/",
+   "url": "https://www.zillow.com/apartments/edison-nj/oxford-arms/5Xt4MX/",
+   "name": "Oxford Arms",
+   "address": "2100 Hana Rd, Edison, NJ",
+   "city": "Edison",
+   "zip": "",
+   "lat": 40.531944,
+   "lng": -74.40834,
+   "price": 2145,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/cccdd11dd64940a8506aa721de59de3d-p_e.jpg",
+   "commute": {
+    "East Brunswick": 25,
+    "Edison": 7
+   },
+   "commuteMax": 25,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2145
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 4.0
+  },
+  {
+   "id": "/apartments/highland-park-nj/highland-living/5YXQZt/",
+   "url": "https://www.zillow.com/apartments/highland-park-nj/highland-living/5YXQZt/",
+   "name": "Highland Living",
+   "address": "Highland Living, 2 Woodbridge Ave #Cb956e58b, Highland Park, NJ 08904",
+   "city": "Highland Park",
+   "zip": "08904",
+   "lat": 40.50062,
+   "lng": -74.42274,
+   "price": 2295,
+   "baths": 1,
+   "sqft": 750,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/c3e2ceee48aa819033f2059beded67ad-p_e.jpg",
+   "commute": {
+    "East Brunswick": 19,
+    "Edison": 8
+   },
+   "commuteMax": 19,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2295
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 4.0
+  },
+  {
+   "id": "/apartments/kendall-park-nj/barrett-country-club/5Y2Yfj/",
+   "url": "https://www.zillow.com/apartments/kendall-park-nj/barrett-country-club/5Y2Yfj/",
+   "name": "Barrett Country Club",
+   "address": "3500 Barrett Dr, Kendall Park, NJ",
+   "city": "Kendall Park",
+   "zip": "",
+   "lat": 40.425495,
+   "lng": -74.56708,
+   "price": 2004,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/c0c93ec19413ff8fe741e6e3a71b01e9-p_e.jpg",
+   "commute": {
+    "East Brunswick": 27,
+    "Edison": 34
+   },
+   "commuteMax": 34,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2004
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 3.7
+  },
+  {
+   "id": "/apartments/piscataway-nj/tanglewood-terrace-apartment-homes/5XtP5z/",
+   "url": "https://www.zillow.com/apartments/piscataway-nj/tanglewood-terrace-apartment-homes/5XtP5z/",
+   "name": "Tanglewood Terrace Apartment Homes",
+   "address": "16 Lenox Ct, Piscataway, NJ",
+   "city": "Piscataway",
+   "zip": "",
+   "lat": 40.565735,
+   "lng": -74.46008,
+   "price": 2050,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/cc795b905cf18798681c2596c905aa02-p_e.jpg",
+   "commute": {
+    "East Brunswick": 32,
+    "Edison": 16
+   },
+   "commuteMax": 32,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2050
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 3.6
+  },
+  {
+   "id": "/homedetails/25-Hillside-Ave-102-Metuchen-NJ-08840/454244589_zpid/",
+   "url": "https://www.zillow.com/homedetails/25-Hillside-Ave-102-Metuchen-NJ-08840/454244589_zpid/",
+   "name": "25 Hillside Ave #102",
+   "address": "25 Hillside Ave #102, Metuchen, NJ 08840",
+   "city": "Metuchen",
+   "zip": "08840",
+   "lat": 40.542522,
+   "lng": -74.36114,
+   "price": 2195,
+   "baths": 1,
+   "sqft": 826,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/999e53cea770bb35a3e52fa82d594c5c-p_e.jpg",
+   "commute": {
+    "East Brunswick": 28,
+    "Edison": 13
+   },
+   "commuteMax": 28,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2195
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 3.6
+  },
+  {
+   "id": "/apartments/edison-nj/grandview-gardens/Ck3Mqm/",
+   "url": "https://www.zillow.com/apartments/edison-nj/grandview-gardens/Ck3Mqm/",
+   "name": "Grandview Gardens",
+   "address": "145A Grandview Ave W, Edison, NJ",
+   "city": "Edison",
+   "zip": "",
+   "lat": 40.53549,
+   "lng": -74.32913,
+   "price": 2125,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/a4e2fb564015410e74966f3dedc5a14c-p_e.jpg",
+   "commute": {
+    "East Brunswick": 29,
+    "Edison": 17
+   },
+   "commuteMax": 29,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2125
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 3.5
+  },
+  {
+   "id": "/apartments/parlin-nj/camelot-at-lamer/5Xrdh5/",
+   "url": "https://www.zillow.com/apartments/parlin-nj/camelot-at-lamer/5Xrdh5/",
+   "name": "Camelot at LaMer",
+   "address": "20 Pointe Of Woods Dr N, Parlin, NJ",
+   "city": "Parlin",
+   "zip": "",
+   "lat": 40.45906,
+   "lng": -74.28197,
+   "price": 2227,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/3dbed9fa7561d3ba9ac7e2ae36dd1e6e-p_e.jpg",
+   "commute": {
+    "East Brunswick": 25,
+    "Edison": 27
+   },
+   "commuteMax": 27,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2227
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 2.8
+  },
+  {
+   "id": "/apartments/middlesex-nj/the-view/CjjC8C/",
+   "url": "https://www.zillow.com/apartments/middlesex-nj/the-view/CjjC8C/",
+   "name": "The View",
+   "address": "The View, 220 Lincoln Blvd #Fac49533d, Middlesex, NJ 08846",
+   "city": "Middlesex",
+   "zip": "08846",
+   "lat": 40.562363,
+   "lng": -74.51337,
+   "price": 2099,
+   "baths": 1,
+   "sqft": 732,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/1c1ae5c8fc15c0ba026540d594d58c34-p_e.jpg",
+   "commute": {
+    "East Brunswick": 35,
+    "Edison": 22
+   },
+   "commuteMax": 35,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2099
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 2.7
+  },
+  {
+   "id": "/apartments/south-amboy-nj/the-pearl-at-station-bay/CvWTYK/",
+   "url": "https://www.zillow.com/apartments/south-amboy-nj/the-pearl-at-station-bay/CvWTYK/",
+   "name": "The Pearl at Station Bay",
+   "address": "The Pearl at Station Bay, 2000 Schindler Dr #131, Old Bridge, NJ 08857",
+   "city": "Old Bridge",
+   "zip": "08857",
+   "lat": 40.485615,
+   "lng": -74.27885,
+   "price": 2275,
+   "baths": 1,
+   "sqft": 772,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/f68a0e7153ad5f2785ab215385c114d4-p_e.jpg",
+   "commute": {
+    "East Brunswick": 28,
+    "Edison": 25
+   },
+   "commuteMax": 28,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2275
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 2.5
+  },
+  {
+   "id": "/apartments/south-amboy-nj/the-axis-at-south-amboy-on-bordentown-ave/CrY7j8/",
+   "url": "https://www.zillow.com/apartments/south-amboy-nj/the-axis-at-south-amboy-on-bordentown-ave/CrY7j8/",
+   "name": "The AXIS at South Amboy on Bordentown Ave",
+   "address": "The AXIS at South Amboy on Bordentown Ave, 611 Bordentown Ave Unit 113, South Amboy, NJ 08879",
+   "city": "South Amboy",
+   "zip": "08879",
+   "lat": 40.474564,
+   "lng": -74.2864,
+   "price": 2300,
+   "baths": 1,
+   "sqft": 727,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/a86ea40078320ba013b1ee71fec21b76-p_e.jpg",
+   "commute": {
+    "East Brunswick": 26,
+    "Edison": 25
+   },
+   "commuteMax": 26,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2300
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 2.4
+  },
+  {
+   "id": "/apartments/south-plainfield-nj/sofia-south-plainfield/5XrsrF/",
+   "url": "https://www.zillow.com/apartments/south-plainfield-nj/sofia-south-plainfield/5XrsrF/",
+   "name": "Sofia South Plainfield",
+   "address": "Sofia South Plainfield, 513 Calderone Ct #Br413, South Plainfield, NJ 07080",
+   "city": "South Plainfield",
+   "zip": "07080",
+   "lat": 40.570248,
+   "lng": -74.4246,
+   "price": 2150,
+   "baths": 1,
+   "sqft": 700,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/d5b1d606b438c56bea01eed4dc57c2a5-p_e.jpg",
+   "commute": {
+    "East Brunswick": 33,
+    "Edison": 14
+   },
+   "commuteMax": 33,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2150
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 2.4
+  },
+  {
+   "id": "/apartments/matawan-nj/oak-tree-apartments/CpRDcM/",
+   "url": "https://www.zillow.com/apartments/matawan-nj/oak-tree-apartments/CpRDcM/",
+   "name": "Oak Tree Apartments",
+   "address": "600 State Highway 34, Matawan, NJ",
+   "city": "Matawan",
+   "zip": "",
+   "lat": 40.418056,
+   "lng": -74.256485,
+   "price": 2195,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/99ab10a6e040f94f27964d92dfaa2768-p_e.jpg",
+   "commute": {
+    "East Brunswick": 28,
+    "Edison": 35
+   },
+   "commuteMax": 35,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2195
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 1.6
+  },
+  {
+   "id": "/apartments/matawan-nj/chelsea-village-apartments/5XnYvj/",
+   "url": "https://www.zillow.com/apartments/matawan-nj/chelsea-village-apartments/5XnYvj/",
+   "name": "Chelsea Village Apartments",
+   "address": "40 Cross Rd, Matawan, NJ",
+   "city": "Matawan",
+   "zip": "",
+   "lat": 40.428974,
+   "lng": -74.24424,
+   "price": 2200,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/c38a6df3a28abd2a94a6bd7e7e5ceae8-p_e.jpg",
+   "commute": {
+    "East Brunswick": 30,
+    "Edison": 35
+   },
+   "commuteMax": 35,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2200
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 1.5
+  },
+  {
+   "id": "/apartments/south-bound-brook-nj/riverbrook-walk/Cjwwb7/",
+   "url": "https://www.zillow.com/apartments/south-bound-brook-nj/riverbrook-walk/Cjwwb7/",
+   "name": "Riverbrook Walk",
+   "address": "Riverbrook Walk, 119 Elizabeth St #631a6c9fa, South Bound Brook, NJ 08880",
+   "city": "South Bound Brook",
+   "zip": "08880",
+   "lat": 40.5541,
+   "lng": -74.53056,
+   "price": 2200,
+   "baths": 1,
+   "sqft": null,
+   "building": false,
+   "img": "https://photos.zillowstatic.com/fp/e84379583ce7728d4d7890c2098b1ae5-p_e.jpg",
+   "commute": {
+    "East Brunswick": 35,
+    "Edison": 23
+   },
+   "commuteMax": 35,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2200
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 1.5
+  },
+  {
+   "id": "/apartments/matawan-nj/chestnut-court/CkBJvQ/",
+   "url": "https://www.zillow.com/apartments/matawan-nj/chestnut-court/CkBJvQ/",
+   "name": "Chestnut Court",
+   "address": "201 Middlesex Rd, Matawan, NJ",
+   "city": "Matawan",
+   "zip": "",
+   "lat": 40.42449,
+   "lng": -74.24728,
+   "price": 2209,
+   "baths": null,
+   "sqft": null,
+   "building": true,
+   "img": "https://photos.zillowstatic.com/fp/53e1324ab2b51c7ab374a4f62e73f8f5-p_e.jpg",
+   "commute": {
+    "East Brunswick": 30,
+    "Edison": 35
+   },
+   "commuteMax": 35,
+   "firstSeen": "2026-12-17",
+   "history": [
+    [
+     "2026-12-17",
+     2209
+    ]
+   ],
+   "priceDrop": 0,
+   "isNew": false,
+   "score": 1.4
+  }
+ ]
+}
