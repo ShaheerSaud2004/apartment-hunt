@@ -47,7 +47,7 @@ def main(raw_path):
             history = history + [[today, price]]
         peak = max(p for _, p in history)
         drop = peak - price if peak > price else 0
-        is_new = first == today and bool(old)
+        is_new = (path not in old and bool(old)) or (prev.get('isNew', False) and first == today)
         # score: cheaper + shorter commute + bigger + fresh price drop
         score = (2300 - price) / 100 + (MAX_COMMUTE - cmax) / 5 + (min(sqft or 700, 1100) - 600) / 200 + (drop / 100) + (1 if is_new else 0)
         out.append({
